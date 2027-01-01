@@ -54,73 +54,73 @@
    "lang": "Python",
    "stars": 0,
    "forks": 0,
-   "updated": "Dec 30"
+   "updated": "Dec 2026"
   },
   "ai-assistent": {
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
    "forks": 0,
-   "updated": "Dec 13"
+   "updated": "Dec 2026"
   },
   "Localizeit": {
    "desc": "",
    "lang": "TypeScript",
    "stars": 0,
    "forks": 1,
-   "updated": "Nov 14"
+   "updated": "Nov 2026"
   },
   "NavDrishti": {
    "desc": "",
    "lang": "",
    "stars": 0,
    "forks": 0,
-   "updated": "Jul 4"
+   "updated": "Jul 2026"
   },
   "PRgenerate": {
    "desc": "",
    "lang": "HTML",
    "stars": 0,
    "forks": 0,
-   "updated": "Jun 19"
+   "updated": "Jun 2026"
   },
   "MERN-Assignment": {
    "desc": "",
    "lang": "HTML",
    "stars": 0,
    "forks": 0,
-   "updated": "Jun 7"
+   "updated": "Jun 2026"
   },
   "Sharda-University-mern-assignment": {
    "desc": "This is the assignment repo for submiting the assignment fot the mern intership in the college.",
    "lang": "",
    "stars": 0,
    "forks": 0,
-   "updated": "Jun 4"
+   "updated": "Jun 2026"
   },
   "microservice-app": {
    "desc": "",
    "lang": "HTML",
    "stars": 0,
    "forks": 0,
-   "updated": "Apr 18"
+   "updated": "Apr 2026"
   },
   "Robtor1": {
    "desc": "",
    "lang": "TypeScript",
    "stars": 0,
    "forks": 0,
-   "updated": "Jan 31"
+   "updated": "Jan 2026"
   },
   "daytona": {
    "desc": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
    "lang": "",
    "stars": 0,
    "forks": 0,
-   "updated": "Jan 27"
+   "updated": "Jan 2026"
   }
  },
- "updated": "Dec 31",
+ "updated": "Jan 1",
  "days": [
   {
    "date": "2025-12-28",
@@ -1964,6 +1964,11 @@
   },
   {
    "date": "2026-12-31",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2027-01-01",
    "count": 0,
    "level": 0
   }
